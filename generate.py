@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""从上游图标库索引重新生成 lige 格式的订阅 JSON。
+"""从上游图标库索引生成图标订阅 JSON。
+
+输出：dashboard-icons.json / selfhst-icons.json（与本脚本同目录）
+格式：{"name": ..., "description": ..., "icons": [{"name": ..., "url": ...}]}
 
 用法： python3 generate.py
-输出： dashboard-icons.json / selfhst-icons.json（与本脚本同目录）
 """
 import json
 import os
