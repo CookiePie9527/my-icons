@@ -1,6 +1,6 @@
 {
  "name": "selfh.st Icons",
- "description": "selfh.st Self-Hosted & Cloud Icons, 3158 icons, source: github.com/selfhst/icons",
+ "description": "selfh.st Self-Hosted & Cloud Icons, 3170 icons, source: github.com/selfhst/icons",
  "icons": [
   {
    "name": "13-feet-ladder",
@@ -685,6 +685,10 @@
   {
    "name": "attic-assets",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/attic-assets.png"
+  },
+  {
+   "name": "attricat",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/attricat.png"
   },
   {
    "name": "atuin",
@@ -2643,6 +2647,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/duplicacy.png"
   },
   {
+   "name": "duplicacy-exporter",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/duplicacy-exporter.png"
+  },
+  {
    "name": "duplicati",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/duplicati.png"
   },
@@ -3495,6 +3503,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/freeipa.png"
   },
   {
+   "name": "freellmapi",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/freellmapi.png"
+  },
+  {
    "name": "freepbx",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/freepbx.png"
   },
@@ -3637,6 +3649,10 @@
   {
    "name": "gentoo",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gentoo.png"
+  },
+  {
+   "name": "geometrikks",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/geometrikks.png"
   },
   {
    "name": "geopulse",
@@ -4567,6 +4583,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ideon.png"
   },
   {
+   "name": "idno",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/idno.png"
+  },
+  {
    "name": "ign",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/ign.png"
   },
@@ -4965,6 +4985,10 @@
   {
    "name": "jitsi-meet",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jitsi-meet.png"
+  },
+  {
+   "name": "jobrat",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/jobrat.png"
   },
   {
    "name": "joomla",
@@ -5803,6 +5827,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/logseq.png"
   },
   {
+   "name": "logshed",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/logshed.png"
+  },
+  {
    "name": "logtide",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/logtide.png"
   },
@@ -6101,6 +6129,10 @@
   {
    "name": "mattermost",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mattermost.png"
+  },
+  {
+   "name": "mausbot",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/mausbot.png"
   },
   {
    "name": "mautic",
@@ -8819,6 +8851,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/printables.png"
   },
   {
+   "name": "printbench",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/printbench.png"
+  },
+  {
    "name": "prismedia",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/prismedia.png"
   },
@@ -10271,6 +10307,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/snappymail.png"
   },
   {
+   "name": "snapraid",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/snapraid.png"
+  },
+  {
    "name": "snikket",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/snikket.png"
   },
@@ -11037,6 +11077,10 @@
   {
    "name": "thingiverse",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/thingiverse.png"
+  },
+  {
+   "name": "thingport",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/thingport.png"
   },
   {
    "name": "thingsboard",
@@ -12181,6 +12225,10 @@
   {
    "name": "windows-terminal",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/windows-terminal.png"
+  },
+  {
+   "name": "windows-troubleshooting-toolkit",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/windows-troubleshooting-toolkit.png"
   },
   {
    "name": "windshift",
