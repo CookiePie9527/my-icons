@@ -1,6 +1,6 @@
 {
  "name": "selfh.st Icons",
- "description": "selfh.st Self-Hosted & Cloud Icons, 3170 icons, source: github.com/selfhst/icons",
+ "description": "selfh.st Self-Hosted & Cloud Icons, 3172 icons, source: github.com/selfhst/icons",
  "icons": [
   {
    "name": "13-feet-ladder",
@@ -4121,6 +4121,10 @@
   {
    "name": "gwn-manager",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/gwn-manager.png"
+  },
+  {
+   "name": "haben",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/haben.png"
   },
   {
    "name": "habitat-social",
@@ -10585,6 +10589,10 @@
   {
    "name": "sshwifty",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sshwifty.png"
+  },
+  {
+   "name": "staaash",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/staaash.png"
   },
   {
    "name": "stackspin",
