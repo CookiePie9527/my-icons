@@ -1,6 +1,6 @@
 {
  "name": "selfh.st Icons",
- "description": "selfh.st Self-Hosted & Cloud Icons, 3172 icons, source: github.com/selfhst/icons",
+ "description": "selfh.st Self-Hosted & Cloud Icons, 3174 icons, source: github.com/selfhst/icons",
  "icons": [
   {
    "name": "13-feet-ladder",
@@ -497,6 +497,10 @@
   {
    "name": "apple",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/apple.png"
+  },
+  {
+   "name": "apple-carplay",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/apple-carplay.png"
   },
   {
    "name": "apple-containers",
@@ -4829,6 +4833,10 @@
   {
    "name": "itsm-ng",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/itsm-ng.png"
+  },
+  {
+   "name": "itunes",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/itunes.png"
   },
   {
    "name": "iventoy",
