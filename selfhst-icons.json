@@ -1,6 +1,6 @@
 {
  "name": "selfh.st Icons",
- "description": "selfh.st Self-Hosted & Cloud Icons, 3174 icons, source: github.com/selfhst/icons",
+ "description": "selfh.st Self-Hosted & Cloud Icons, 3175 icons, source: github.com/selfhst/icons",
  "icons": [
   {
    "name": "13-feet-ladder",
@@ -12613,6 +12613,10 @@
   {
    "name": "zerotier",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/zerotier.png"
+  },
+  {
+   "name": "zfs-rent",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/zfs-rent.png"
   },
   {
    "name": "zigbee",
