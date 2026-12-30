@@ -1,6 +1,6 @@
 {
  "name": "selfh.st Icons",
- "description": "selfh.st Self-Hosted & Cloud Icons, 3175 icons, source: github.com/selfhst/icons",
+ "description": "selfh.st Self-Hosted & Cloud Icons, 3179 icons, source: github.com/selfhst/icons",
  "icons": [
   {
    "name": "13-feet-ladder",
@@ -4307,6 +4307,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/here-now.png"
   },
   {
+   "name": "heritage-genealogy",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/heritage-genealogy.png"
+  },
+  {
    "name": "hermes-agent",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/hermes-agent.png"
   },
@@ -5509,6 +5513,10 @@
   {
    "name": "launcharr",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/launcharr.png"
+  },
+  {
+   "name": "lazybackup",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/lazybackup.png"
   },
   {
    "name": "lazylibrarian",
@@ -7031,6 +7039,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/netlock-rmm.png"
   },
   {
+   "name": "netmedic",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/netmedic.png"
+  },
+  {
    "name": "netonnet",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/netonnet.png"
   },
@@ -8389,6 +8401,10 @@
   {
    "name": "photoview",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/photoview.png"
+  },
+  {
+   "name": "php",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/php.png"
   },
   {
    "name": "phpipam",
