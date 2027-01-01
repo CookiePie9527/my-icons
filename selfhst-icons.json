@@ -1,6 +1,6 @@
 {
  "name": "selfh.st Icons",
- "description": "selfh.st Self-Hosted & Cloud Icons, 3179 icons, source: github.com/selfhst/icons",
+ "description": "selfh.st Self-Hosted & Cloud Icons, 3187 icons, source: github.com/selfhst/icons",
  "icons": [
   {
    "name": "13-feet-ladder",
@@ -1295,6 +1295,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/calibre-web.png"
   },
   {
+   "name": "calibre-web-automated",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/calibre-web-automated.png"
+  },
+  {
    "name": "calibre-web-automated-book-downloader",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/calibre-web-automated-book-downloader.png"
   },
@@ -1661,6 +1665,18 @@
   {
    "name": "clovalink",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/clovalink.png"
+  },
+  {
+   "name": "cmddy",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cmddy.png"
+  },
+  {
+   "name": "cmdsmtp",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cmdsmtp.png"
+  },
+  {
+   "name": "cmdvpn",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/cmdvpn.png"
   },
   {
    "name": "cmintey-wishlist",
@@ -2165,6 +2181,10 @@
   {
    "name": "debrid-unlimited-media-bridge",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/debrid-unlimited-media-bridge.png"
+  },
+  {
+   "name": "deckview",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/deckview.png"
   },
   {
    "name": "decypharr",
@@ -10439,6 +10459,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sonobarr.png"
   },
   {
+   "name": "sonora",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sonora.png"
+  },
+  {
    "name": "sony",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/sony.png"
   },
@@ -11107,6 +11131,10 @@
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/theme-park.png"
   },
   {
+   "name": "themis",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/themis.png"
+  },
+  {
    "name": "thingiverse",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/thingiverse.png"
   },
@@ -11121,6 +11149,10 @@
   {
    "name": "thinkread",
    "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/thinkread.png"
+  },
+  {
+   "name": "thoth-coding",
+   "url": "https://cdn.jsdelivr.net/gh/selfhst/icons/png/thoth-coding.png"
   },
   {
    "name": "thread",
